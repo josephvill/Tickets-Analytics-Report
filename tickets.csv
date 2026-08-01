@@ -1,0 +1,11 @@
+ticket_id,customer,category,priority,status,response_time_minutes,agent
+1001,Acme,Login,High,Closed,15,Sarah
+1002,Acme,VPN,Medium,Open,42,John
+1003,Globex,Email,Low,Closed,12,Sarah
+1004,Initech,VPN,High,Closed,75,Mike
+1005,Acme,Login,Medium,Closed,20,John
+1006,Globex,Hardware,High,Open,90,Mike
+1007,Initech,VPN,Medium,Closed,35,Sarah
+1008,Acme,Email,Low,Closed,8,John
+1009,Globex,Login,High,Closed,18,Sarah
+1010,Initech,Hardware,High,Open,120,Mike
